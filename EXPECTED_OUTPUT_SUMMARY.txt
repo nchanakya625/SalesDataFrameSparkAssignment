@@ -1,0 +1,23 @@
+Raw rows: 86
+Valid rows: 80
+Invalid rows: 6
+
+Category revenue (INR):
+Electronics: 2038635.50
+Furniture: 331175.00
+Accessories: 31163.00
+Stationery: 15498.90
+
+Top five products by quantity:
+Pen Set: quantity=55, revenue=6566.40
+Monitor: quantity=43, revenue=537500.00
+Headphones: quantity=36, revenue=63360.00
+Smartphone: quantity=35, revenue=764940.00
+Notebook Pack: quantity=35, revenue=8932.50
+
+Location revenue (INR):
+Delhi: 893854.20
+Bengaluru: 566800.00
+Chennai: 328022.90
+Hyderabad: 322891.70
+Mumbai: 304903.60
